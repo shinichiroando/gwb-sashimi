@@ -66,7 +66,7 @@ The same calculation with the fixed-mass Boylan-Kolchin et al. (2008) delay is `
 ./reproduce_paper.sh
 ```
 
-This builds the caches, runs every chain with the settings stored in the published chains, and regenerates `paper/numbers.tex` and `paper/figs/`. The full run takes about a day on 8 cores. The MCMC chains used in the paper are available at Zenodo (DOI: to be added); place them in `output/` and run only `make_numbers.py` and `fig_paper.py`.
+This builds the caches, runs every chain with the settings stored in the published chains, and regenerates `paper/numbers.tex` and `paper/figs/`. The full run takes about a day on 8 cores.
 
 ## Data
 
