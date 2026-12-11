@@ -1,10 +1,11 @@
 # gwb-sashimi
+[![arXiv](https://img.shields.io/badge/arXiv-2610.06220-green.svg)](https://arxiv.org/abs/2610.06220)
 
 Semi-analytic model of the nanohertz gravitational-wave background (GWB) from supermassive black hole (SMBH) binaries, built on the [SASHIMI](https://github.com/shinichiroando/sashimi-c) machinery and fitted directly to pulsar-timing data.
 
 This repository contains the code behind
 
-> S. Ando, *Gravitational-wave background from supermassive black holes without merger trees: Tidally regulated mergers and direct inference from the NANOGrav 15 yr data* (2026), arXiv:XXXX.XXXXX
+> S. Ando, *Gravitational-wave background from supermassive black holes without merger trees: Tidally regulated mergers and direct inference from the NANOGrav 15 yr data* (2026), [arXiv:2610.06220](https://arxiv.org/abs/2610.06220) [astro-ph.CO]
 
 ## What it does
 
