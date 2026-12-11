@@ -1,0 +1,42 @@
+# paper.mplstyle — physics-journal defaults (REVTeX single column)
+# Usage: plt.style.use("path/to/paper.mplstyle")
+
+figure.figsize: 3.4, 2.55
+figure.dpi: 150
+
+font.family: serif
+font.serif: STIXGeneral, DejaVu Serif
+mathtext.fontset: stix
+font.size: 9
+axes.labelsize: 9
+axes.titlesize: 9
+legend.fontsize: 8
+xtick.labelsize: 8
+ytick.labelsize: 8
+
+axes.linewidth: 0.6
+lines.linewidth: 1.2
+lines.markersize: 4
+errorbar.capsize: 2
+
+xtick.direction: in
+ytick.direction: in
+xtick.top: True
+ytick.right: True
+xtick.minor.visible: True
+ytick.minor.visible: True
+xtick.major.size: 3.5
+ytick.major.size: 3.5
+xtick.minor.size: 2
+ytick.minor.size: 2
+
+legend.frameon: False
+legend.handlelength: 1.8
+
+# Okabe–Ito colorblind-safe cycle
+axes.prop_cycle: cycler('color', ['0072B2', 'D55E00', '009E73', 'CC79A7', 'E69F00', '56B4E9', '000000'])
+
+savefig.format: pdf
+savefig.bbox: tight
+savefig.pad_inches: 0.02
+savefig.dpi: 300

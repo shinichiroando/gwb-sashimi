@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+cache/
+output/*
+!output/.gitkeep
+paper/*
+!paper/figs/
+paper/figs/*
+!paper/figs/.gitkeep
+logs/
+*.log
