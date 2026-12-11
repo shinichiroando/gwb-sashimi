@@ -19,3 +19,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+The NANOGrav 15-yr data in data_ng15/ are not covered by the MIT License above.
+They are redistributed unchanged under the Creative Commons Attribution 4.0
+International License (CC-BY-4.0); source: Zenodo 21844115 (NANOGrav, v2.0.0).

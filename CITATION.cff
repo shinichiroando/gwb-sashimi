@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "gwb-sashimi"
+authors:
+  - family-names: Ando
+    given-names: "Shin'ichiro"
+license: MIT
+repository-code: "https://github.com/shinichiroando/gwb-sashimi"
+preferred-citation:
+  type: article
+  title: "Gravitational-wave background from supermassive black holes without merger trees: Tidally regulated mergers and direct inference from the NANOGrav 15 yr data"
+  authors:
+    - family-names: Ando
+      given-names: "Shin'ichiro"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2610.06220"
+  url: "https://arxiv.org/abs/2610.06220"
