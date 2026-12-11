@@ -3,8 +3,8 @@
 #
 #   ./reproduce_paper.sh            # full run (~1 day on 8 cores)
 #
-# Chain settings (walkers, steps, seeds, dropped bins) are those stored in
-# the published chains. Outputs go to output/ (chains, caches) and paper/
+# Chain settings (walkers, steps, seeds, dropped bins) are those used in
+# the paper. Outputs go to output/ (chains, caches) and paper/
 # (numbers.tex, sys_numbers.tex, hmf_numbers.tex, figs/*.pdf).
 set -eu
 cd "$(dirname "$0")"
